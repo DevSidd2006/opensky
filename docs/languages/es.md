@@ -194,8 +194,8 @@ La aplicación es gratuita. Los comandos y modelos locales no consumen créditos
 | OpenAI · GPT-Realtime-2.1 | $1.33 | $6.63 | $10.61 |
 | Vercel AI Gateway · Gemini 4 Neon Fast | $0.92 | $4.58 | $7.34 |
 | OpenRouter · Gemini 4 Neon | $0.55 | $2.76 | $4.41 |
-| Gemini Live · 10 min / h | $0.63 | $3.15 | $5.04 |
-| Gemini Live · 60 min / h | $3.08 | $15.39 | $24.63 |
+| Gemini Live · 10 min / h | $0.95 | $4.77 | $7.62 |
+| Gemini Live · 60 min / h | $5.02 | $25.08 | $40.12 |
 
 En las dos filas de Gemini Live solo cambia el tiempo que compartes la pantalla y el micrófono. [Ver tarifas y supuestos](../costs.md)
 
